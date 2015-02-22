@@ -20,7 +20,7 @@ Independente da validação de escrita, a leitura deve ser realizada sem erros, 
 
 ### Leitura de tabelas externas
 
-Em breve, farei um mecanismo para auto-atualização das tabelas externas. Tenho duas ideias quanto a forma que elas serão realizadas:
+Em breve, farei um mecanismo para auto-atualização das tabelas externas. Preciso de sugestões e validação da ideia quanto a sua implementação. Tenho duas ideias quanto a forma que elas serão realizadas:
 
 1) um mecanismo embutido na biblioteca que baixará as bibliotecas da receita
  * PRÓ: não dependerá de atualização da biblioteca python-sped
