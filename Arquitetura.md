@@ -32,7 +32,7 @@ Módulo que contem os registros, blocos e demais itens relativos ao EFD-PIS/COFI
 
 Toda as funções, registros e operações que sejam iguais/semelhantes entre os módulos do SPED devem ficar no módulo [sped](https://github.com/sped-br/python-sped/tree/master/sped). Assim está garantido o reuso entre os módulos inferiores estás similariedades.
 
-### [Classe ArquivoDigial](https://github.com/sped-br/python-sped/blob/master/sped/arquivos.py)
+### [Classe ArquivoDigital](https://github.com/sped-br/python-sped/blob/master/sped/arquivos.py)
 
 Classe abstrata que contém toda a funcionalidade base para ler e salvar arquivos digitais do SPED.
 
